@@ -1,0 +1,48 @@
+﻿@model WebApplication_MVC_ITI.Models.Student
+
+@{
+    ViewData["Title"] = "Student Details";
+}
+
+<h3>Student Details</h3>
+<hr />
+
+<div class="row">
+    <div class="col-md-8">
+
+        <dl class="row">
+            <dt class="col-sm-3">Full Name</dt>
+            <dd class="col-sm-9">@Model.FullName</dd>
+
+            <dt class="col-sm-3">Age</dt>
+            <dd class="col-sm-9">@Model.Age</dd>
+
+            <dt class="col-sm-3">Address</dt>
+            <dd class="col-sm-9">@Model.Address</dd>
+
+            <dt class="col-sm-3">Email</dt>
+            <dd class="col-sm-9">@Model.Email</dd>
+
+            <dt class="col-sm-3">Department</dt>
+            <dd class="col-sm-9">@Model.department?.Name</dd>
+
+            <dt class="col-sm-3">Image</dt>
+            <dd class="col-sm-9">
+                @if (!string.IsNullOrEmpty(Model.Imge))
+                {
+                    <img src="~/Images/@Model.Imge" class="img-fluid img-thumbnail" style="max-width:400px;" />
+                }
+                else
+                {
+                    <span>No Image Found</span>
+                }
+            </dd>
+        </dl>
+
+    </div>
+</div>
+
+<div>
+    <a asp-action="Edit" asp-route-id="@Model.id" class="btn btn-primary">Edit</a>
+    <a asp-action="Index" class="btn btn-secondary ml-2">Back to List</a>
+</div>

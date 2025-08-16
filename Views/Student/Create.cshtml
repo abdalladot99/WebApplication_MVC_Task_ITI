@@ -1,0 +1,74 @@
+﻿@model WebApplication_MVC_ITI.Models.Student
+
+<h4>Create Student</h4>
+<hr />
+
+<div class="row">
+
+    <!-- Left side: the form -->
+    <div class="col-md-7">
+        <form asp-action="Create" enctype="multipart/form-data">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="form-group">
+                <label asp-for="FullName"></label>
+                <input asp-for="FullName" class="form-control" />
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Age"></label>
+                <input asp-for="Age" class="form-control" />
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Address"></label>
+                <input asp-for="Address" class="form-control" />
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Email"></label>
+                <input asp-for="Email" class="form-control" />
+            </div>
+
+            <div class="form-group">
+                <label asp-for="DepID"></label>
+                <select asp-for="DepID" class="form-control" asp-items="ViewBag.Departments">
+                    <option selected disabled>Select Department .....</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Upload Image</label>
+                <input asp-for="ImageFile" type="file" class="form-control" onchange="previewImage(event)" accept="image/*" />
+            </div>
+
+            <div class="mt-3">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+
+    <!-- Right side: image preview -->
+    <div class="col-md-5 d-flex align-items-start justify-content-center">
+        <img id="imagePreview" src="~/Images/default.png"
+             style="display:none; max-width: 100%; max-height: 350px; border:1px solid #ccc; border-radius:8px;" />
+    </div>
+
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+
+    <script>
+        function previewImage(event) {
+            var input = event.target;
+            var preview = document.getElementById('imagePreview');
+            if (input.files && input.files[0]) {
+                preview.src = URL.createObjectURL(input.files[0]);
+                preview.style.display = 'block';
+            }
+        }
+    </script>
+}

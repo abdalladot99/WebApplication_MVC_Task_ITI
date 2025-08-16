@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\engab\\Downloads\\Console_App_ITI\\WebApplication_MVC_ITI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0575C284-D1E5-4EAF-9670-FF9ACBB530EC}|WebApplication_MVC_ITI.csproj|c:\\users\\engab\\downloads\\console_app_iti\\webapplication_mvc_iti\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0575C284-D1E5-4EAF-9670-FF9ACBB530EC}|WebApplication_MVC_ITI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0575C284-D1E5-4EAF-9670-FF9ACBB530EC}|WebApplication_MVC_ITI.csproj|c:\\users\\engab\\downloads\\console_app_iti\\webapplication_mvc_iti\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0575C284-D1E5-4EAF-9670-FF9ACBB530EC}|WebApplication_MVC_ITI.csproj|solutionrelative:controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0575C284-D1E5-4EAF-9670-FF9ACBB530EC}|WebApplication_MVC_ITI.csproj|c:\\users\\engab\\downloads\\console_app_iti\\webapplication_mvc_iti\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0575C284-D1E5-4EAF-9670-FF9ACBB530EC}|WebApplication_MVC_ITI.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\engab\\Downloads\\Console_App_ITI\\WebApplication_MVC_ITI\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\engab\\Downloads\\Console_App_ITI\\WebApplication_MVC_ITI\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T13:00:54.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\engab\\Downloads\\Console_App_ITI\\WebApplication_MVC_ITI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\engab\\Downloads\\Console_App_ITI\\WebApplication_MVC_ITI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T10:49:38.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\engab\\Downloads\\Console_App_ITI\\WebApplication_MVC_ITI\\DATA\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DATA\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\engab\\Downloads\\Console_App_ITI\\WebApplication_MVC_ITI\\DATA\\AppDbContext.cs",
+              "RelativeToolTip": "DATA\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T10:48:23.145Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
